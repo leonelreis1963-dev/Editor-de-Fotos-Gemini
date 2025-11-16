@@ -1,0 +1,5 @@
+{
+  "name": "Editor de Fotos IA Gemini",
+  "description": "Um editor de fotos simples que usa a API Gemini para remover fundos e aplicar edições criativas a partir de prompts de texto.",
+  "requestFramePermissions": []
+}
