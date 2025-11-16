@@ -1,14 +1,14 @@
 import { GoogleGenAI, Modality } from "@google/genai";
 
-const API_KEY = process.env.API_KEY;
-
-if (!API_KEY) {
-  throw new Error("A variável de ambiente API_KEY não está definida.");
-}
-
-const ai = new GoogleGenAI({ apiKey: API_KEY });
-
 export async function editImage(prompt: string, imageBase64: string, mimeType: string): Promise<string> {
+  const API_KEY = process.env.API_KEY;
+
+  if (!API_KEY) {
+    throw new Error("A variável de ambiente API_KEY não está definida ou não está acessível.");
+  }
+
+  const ai = new GoogleGenAI({ apiKey: API_KEY });
+
   try {
     const imagePart = {
       inlineData: {
